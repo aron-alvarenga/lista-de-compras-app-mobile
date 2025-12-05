@@ -154,7 +154,7 @@ Contribuições são sempre bem-vindas! Sinta-se à vontade para:
 
 ## 📮 Contato
 
-Para dúvidas, sugestões ou problemas, abra uma [issue](https://github.com/seu-usuario/lista-de-compras/issues) no repositório.
+Para dúvidas, sugestões ou problemas, abra uma [issue](https://github.com/aron-alvarenga/lista-de-compras-app-mobile/issues) no repositório.
 
 ---
 
